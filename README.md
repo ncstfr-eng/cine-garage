@@ -10,11 +10,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ncstfr-eng/cine-garage/raw/main/telecharger/Cine-Garage-Installation.exe"><img src="docs/telecharger.png" width="360" alt="Télécharger le jeu (Windows, 57 Mo, version 1.1.0)"></a>
+  <a href="https://github.com/ncstfr-eng/cine-garage/raw/main/telecharger/Cine-Garage-Installation.exe"><img src="docs/v110/telecharger.png" width="360" alt="Télécharger le jeu (Windows, 57 Mo, version 1.1.0)"></a>
 </p>
 
 <p align="center">
-  <img src="docs/01_titre.jpg" width="900" alt="Écran titre de Ciné-Garage">
+  <img src="docs/v110/01_titre.jpg" width="900" alt="Écran titre de Ciné-Garage">
 </p>
 
 ---
@@ -37,7 +37,7 @@ la location par courrier, l'arrivée du streaming, la conquête du monde, puis t
 ## Quatre ères, quatre métiers
 
 <p align="center">
-  <img src="docs/eres.jpg" width="900" alt="Les 4 ères : garage, entrepôt, Tour Horizon, campus">
+  <img src="docs/v110/eres.jpg" width="900" alt="Les 4 ères : garage, entrepôt, Tour Horizon, campus">
 </p>
 
 | Ère | Où | Ce que tu fais |
@@ -54,7 +54,7 @@ la location par courrier, l'arrivée du streaming, la conquête du monde, puis t
 Tout se gère depuis l'ordinateur du bureau. Il change avec son époque : **Théo OS 98**, puis **Théo OS XB** en 2005, puis **Théo OS 10** en 2015.
 
 <p align="center">
-  <img src="docs/bureaux.jpg" width="900" alt="Les trois bureaux : Théo OS 98, XB et 10">
+  <img src="docs/v110/bureaux.jpg" width="900" alt="Les trois bureaux : Théo OS 98, XB et 10">
 </p>
 
 | Application | Dès | À quoi elle sert |
@@ -76,12 +76,12 @@ Tout se gère depuis l'ordinateur du bureau. Il change avec son époque : **Thé
 
 | | |
 |---|---|
-| <img src="docs/12_app_internet.jpg" alt="DVDiscount 98"><br>**Internet** : le site DVDiscount 98 | <img src="docs/13_app_stock.jpg" alt="Stock DVD"><br>**Stock DVD** : prix et durée de chaque film |
-| <img src="docs/14_app_avis.jpg" alt="Avis clients"><br>**Avis clients** : le livre d'or | <img src="docs/15_app_recherche.jpg" alt="Recherche"><br>**Recherche** : de nouveaux genres à débloquer |
-| <img src="docs/22_app_recrutement.jpg" alt="Recrutement"><br>**Recrutement** : ton équipe et les candidats | <img src="docs/23_app_formation.jpg" alt="Formation"><br>**Formation** : pour toi et tes employés |
-| <img src="docs/24_app_immobilier.jpg" alt="Immobilier"><br>**Immobilier** : le prochain déménagement | <img src="docs/31_app_plateforme.jpg" alt="Plateforme"><br>**Plateforme** : serveurs et fonctionnalités |
-| <img src="docs/32_app_abonnements.jpg" alt="Abonnements"><br>**Abonnements** : 3 offres et 20 options | <img src="docs/33_app_monde.jpg" alt="Monde"><br>**Monde** : ouvrir de nouveaux pays |
-| <img src="docs/34_app_catalogue.jpg" alt="Catalogue"><br>**Catalogue** : tes licences de films | <img src="docs/45_app_labo.jpg" alt="Labo"><br>**Labo** : formats et options de tournage |
+| <img src="docs/v110/12_app_internet.jpg" alt="DVDiscount 98"><br>**Internet** : le site DVDiscount 98 | <img src="docs/v110/13_app_stock.jpg" alt="Stock DVD"><br>**Stock DVD** : prix et durée de chaque film |
+| <img src="docs/v110/14_app_avis.jpg" alt="Avis clients"><br>**Avis clients** : le livre d'or | <img src="docs/v110/15_app_recherche.jpg" alt="Recherche"><br>**Recherche** : de nouveaux genres à débloquer |
+| <img src="docs/v110/22_app_recrutement.jpg" alt="Recrutement"><br>**Recrutement** : ton équipe et les candidats | <img src="docs/v110/23_app_formation.jpg" alt="Formation"><br>**Formation** : pour toi et tes employés |
+| <img src="docs/v110/24_app_immobilier.jpg" alt="Immobilier"><br>**Immobilier** : le prochain déménagement | <img src="docs/v110/31_app_plateforme.jpg" alt="Plateforme"><br>**Plateforme** : serveurs et fonctionnalités |
+| <img src="docs/v110/32_app_abonnements.jpg" alt="Abonnements"><br>**Abonnements** : 3 offres et 20 options | <img src="docs/v110/33_app_monde.jpg" alt="Monde"><br>**Monde** : ouvrir de nouveaux pays |
+| <img src="docs/v110/34_app_catalogue.jpg" alt="Catalogue"><br>**Catalogue** : tes licences de films | <img src="docs/v110/45_app_labo.jpg" alt="Labo"><br>**Labo** : formats et options de tournage |
 
 ---
 
@@ -93,8 +93,8 @@ Puis trois phases (**écriture, tournage, post-production**) où tu répartis le
 
 | | |
 |---|---|
-| <img src="docs/41_studio_phase.jpg" alt="Phase d'écriture"><br>**Une phase de production** : curseurs, équipe et options | <img src="docs/42_critiques.jpg" alt="Critiques"><br>**Le verdict des critiques** |
-| <img src="docs/44_app_studio.jpg" alt="Studio"><br>**Le Studio** : nouveaux projets et productions sorties | <img src="docs/40_ere4_campus_tournage.jpg" alt="Tournage au campus"><br>**Le campus** en plein tournage |
+| <img src="docs/v110/41_studio_phase.jpg" alt="Phase d'écriture"><br>**Une phase de production** : curseurs, équipe et options | <img src="docs/v110/42_critiques.jpg" alt="Critiques"><br>**Le verdict des critiques** |
+| <img src="docs/v110/44_app_studio.jpg" alt="Studio"><br>**Le Studio** : nouveaux projets et productions sorties | <img src="docs/v110/40_ere4_campus_tournage.jpg" alt="Tournage au campus"><br>**Le campus** en plein tournage |
 
 ---
 
@@ -102,7 +102,7 @@ Puis trois phases (**écriture, tournage, post-production**) où tu répartis le
 
 | | |
 |---|---|
-| <img src="docs/50_succes.jpg" alt="Succès"><br>**31 succès**, du « Premier carton » à la « Légende d'Hollywood ». Ils restent débloqués d'une partie à l'autre. | <img src="docs/51_options.jpg" alt="Options"><br>**Options** : volumes, taille de la fenêtre ou plein écran (F11), aide, sauvegarde automatique, mises à jour |
+| <img src="docs/v110/50_succes.jpg" alt="Succès"><br>**31 succès**, du « Premier carton » à la « Légende d'Hollywood ». Ils restent débloqués d'une partie à l'autre. | <img src="docs/v110/51_options.jpg" alt="Options"><br>**Options** : volumes, taille de la fenêtre ou plein écran (F11), aide, sauvegarde automatique, mises à jour |
 
 **Difficulté**, choisie au début de chaque partie :
 
