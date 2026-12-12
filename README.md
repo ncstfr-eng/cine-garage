@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ncstfr-eng/cine-garage/raw/main/telecharger/Cine-Garage-Installation.exe"><b>⬇ Télécharger le jeu (Windows, 36 Mo)</b></a>
+  <a href="https://github.com/ncstfr-eng/cine-garage/raw/main/telecharger/Cine-Garage-Installation.exe"><img src="docs/telecharger.png" width="360" alt="Télécharger le jeu (Windows, 36 Mo)"></a>
 </p>
 
 <p align="center">
@@ -25,12 +25,12 @@ Nous sommes en **1998**. Tu ouvres un petit vidéoclub dans ton garage, avec 2 0
 Achète les bons films au bon prix, rends tes clients heureux, recrute une équipe… et traverse **28 ans** d'histoire du cinéma à la maison :
 la location par courrier, l'arrivée du streaming, la conquête du monde, puis tes propres films et séries, jusqu'aux grandes cérémonies de statuettes.
 
-- 🎬 **4 ères** avec leur décor, leurs règles et leurs applications
-- 🖥️ **Un vrai petit ordinateur** dans le jeu, qui se modernise avec les années
-- 📈 **Une économie vivante** : demande, saisons, tendances, concurrents, crises et événements
-- ⭐ **Des critiques**, des avis clients, des actualités et des statuettes
-- 🏆 **31 succès** à débloquer, dont 6 secrets
-- 🎚️ **3 difficultés** : Facile, Normal ou Difficile
+- **4 ères** avec leur décor, leurs règles et leurs applications
+- **Un vrai petit ordinateur** dans le jeu, qui se modernise avec les années
+- **Une économie vivante** : demande, saisons, tendances, concurrents, crises et événements
+- **Des critiques**, des avis clients, des actualités et des statuettes
+- **31 succès** à débloquer, dont 6 secrets
+- **3 difficultés** : Facile, Normal ou Difficile
 
 ---
 
@@ -42,10 +42,10 @@ la location par courrier, l'arrivée du streaming, la conquête du monde, puis t
 
 | Ère | Où | Ce que tu fais |
 |---|---|---|
-| **1 · 1998** | **Le garage** | Tu achètes des DVD sur Internet, fixes les prix et les durées de location, et tu lis les avis de tes clients. Chaque film loué rapporte des points de recherche pour débloquer de nouveaux genres. |
-| **2 · 2003** | **L'entrepôt** | La location par courrier ! Tu recrutes des préparateurs, des magasiniers et des cinéphiles, tu les formes, et tu lances tes premières campagnes de pub. |
-| **3 · 2010** | **La Tour Horizon** | Le streaming commence. Tu achètes des licences de films, construis ta plateforme (HD, 4K, profils, téléchargement…), crées jusqu'à **3 offres d'abonnement** et ouvres le service pays après pays. |
-| **4 · 2016** | **Le campus** | Ton propre studio : courts métrages, séries, puis films et blockbusters. Écriture, tournage, post-production… puis le verdict des critiques et du box-office. |
+| **1** · 1998 | **Le garage** | Tu achètes des DVD sur Internet, fixes les prix et les durées de location, et tu lis les avis de tes clients. Chaque film loué rapporte des points de recherche pour débloquer de nouveaux genres. |
+| **2** · 2003 | **L'entrepôt** | La location par courrier ! Tu recrutes des préparateurs, des magasiniers et des cinéphiles, tu les formes, et tu lances tes premières campagnes de pub. |
+| **3** · 2010 | **La Tour Horizon** | Le streaming commence. Tu achètes des licences de films, construis ta plateforme (HD, 4K, profils, téléchargement…), crées jusqu'à **3 offres d'abonnement** et ouvres le service pays après pays. |
+| **4** · 2016 | **Le campus** | Ton propre studio : courts métrages, séries, puis films et blockbusters. Écriture, tournage, post-production… puis le verdict des critiques et du box-office. |
 
 ---
 
@@ -59,18 +59,18 @@ Tout se gère depuis l'ordinateur du bureau. Il change avec son époque : **Thé
 
 | Application | Dès | À quoi elle sert |
 |---|---|---|
-| 🌐 **Internet** | Ère 1 | Le site **DVDiscount 98** : acheter des DVD, au prix du moment (il suit la demande) |
-| 📦 **Stock DVD / Catalogue** | Ère 1 | Prix et durée de location de chaque film, puis tes licences de streaming |
-| 💡 **Recherche** | Ère 1 | Dépenser tes points pour débloquer de nouveaux genres (science-fiction, super-héros…) |
-| 💬 **Avis clients** | Ère 1 | Le livre d'or : ce que les clients pensent de toi, étoile par étoile |
-| 🎓 **Formation** | Ère 1 | Te former (négociation, accueil, étude de marché…) puis former ton équipe |
-| 🏠 **Immobilier** | Ère 2 | Trouver un local plus grand et déménager |
-| 📇 **Recrutement** | Ère 2 | Les petites annonces : embaucher, augmenter, licencier |
-| 📺 **Plateforme** | Ère 3 | Construire ta plateforme de streaming et ses 23 fonctionnalités |
-| 🗺️ **Monde** | Ère 3 | Une vraie carte du monde pour ouvrir ton service dans de nouveaux pays |
-| 🎟️ **Abonnements** | Ère 3 | Jusqu'à 3 offres, avec prix et options (4K, écrans, pub, essai gratuit, sport…) |
-| 🎬 **Studio** | Ère 4 | Lancer une production, choisir l'équipe, suivre le tournage |
-| 🧪 **Labo** | Ère 4 | Débloquer de nouveaux formats et des options de tournage |
+| **Internet** | Ère 1 | Le site **DVDiscount 98** : acheter des DVD, au prix du moment (il suit la demande) |
+| **Stock DVD / Catalogue** | Ère 1 | Prix et durée de location de chaque film, puis tes licences de streaming |
+| **Recherche** | Ère 1 | Dépenser tes points pour débloquer de nouveaux genres (science-fiction, super-héros…) |
+| **Avis clients** | Ère 1 | Le livre d'or : ce que les clients pensent de toi, étoile par étoile |
+| **Formation** | Ère 1 | Te former (négociation, accueil, étude de marché…) puis former ton équipe |
+| **Immobilier** | Ère 2 | Trouver un local plus grand et déménager |
+| **Recrutement** | Ère 2 | Les petites annonces : embaucher, augmenter, licencier |
+| **Plateforme** | Ère 3 | Construire ta plateforme de streaming et ses 23 fonctionnalités |
+| **Monde** | Ère 3 | Une vraie carte du monde pour ouvrir ton service dans de nouveaux pays |
+| **Abonnements** | Ère 3 | Jusqu'à 3 offres, avec prix et options (4K, écrans, pub, essai gratuit, sport…) |
+| **Studio** | Ère 4 | Lancer une production, choisir l'équipe, suivre le tournage |
+| **Labo** | Ère 4 | Débloquer de nouveaux formats et des options de tournage |
 
 ### En images
 
