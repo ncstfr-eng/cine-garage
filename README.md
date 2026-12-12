@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ncstfr-eng/cine-garage/raw/main/telecharger/Cine-Garage-Installation.exe"><img src="docs/telecharger.png" width="360" alt="Télécharger le jeu (Windows, 36 Mo)"></a>
+  <a href="https://github.com/ncstfr-eng/cine-garage/raw/main/telecharger/Cine-Garage-Installation.exe"><img src="docs/telecharger.png" width="360" alt="Télécharger le jeu (Windows, 57 Mo, version 1.1.0)"></a>
 </p>
 
 <p align="center">
@@ -102,7 +102,7 @@ Puis trois phases (**écriture, tournage, post-production**) où tu répartis le
 
 | | |
 |---|---|
-| <img src="docs/50_succes.jpg" alt="Succès"><br>**31 succès**, du « Premier carton » à la « Légende d'Hollywood ». Ils restent débloqués d'une partie à l'autre. | <img src="docs/51_options.jpg" alt="Options"><br>**Options** : volumes, plein écran, aide, sauvegarde automatique, mises à jour |
+| <img src="docs/50_succes.jpg" alt="Succès"><br>**31 succès**, du « Premier carton » à la « Légende d'Hollywood ». Ils restent débloqués d'une partie à l'autre. | <img src="docs/51_options.jpg" alt="Options"><br>**Options** : volumes, taille de la fenêtre ou plein écran (F11), aide, sauvegarde automatique, mises à jour |
 
 **Difficulté**, choisie au début de chaque partie :
 
@@ -113,9 +113,20 @@ Puis trois phases (**écriture, tournage, post-production**) où tu répartis le
 
 ---
 
+## Nouveautés de la version 1.1.0
+
+- **Taille de la fenêtre** dans les Options (plein écran, 1280 × 720, 1600 × 900, 1920 × 1080…). Le jeu démarre en plein écran, et **F11** passe du plein écran à la fenêtre.
+- **Nouveaux décors** pour la Tour Horizon (ère 3) et le campus (ère 4).
+- **Nouvelles musiques** : deux morceaux qui s'enchaînent pour l'entrepôt, le siège et le campus, plus une musique de succès et une d'échec.
+- **Corrigé** : la musique ne repart plus du début quand on change le volume.
+- **Corrigé** : les fenêtres de l'ordinateur ne clignotent plus.
+- Les boutons du menu s'animent au survol de la souris.
+
+---
+
 ## Installer le jeu
 
-1. **[Télécharge Cine-Garage-Installation.exe](https://github.com/ncstfr-eng/cine-garage/raw/main/telecharger/Cine-Garage-Installation.exe)** (36 Mo). Le lien donne toujours la dernière version.
+1. **[Télécharge Cine-Garage-Installation.exe](https://github.com/ncstfr-eng/cine-garage/raw/main/telecharger/Cine-Garage-Installation.exe)** (57 Mo). Le lien donne toujours la dernière version.
 2. Lance le fichier et suis l'assistant. Pas besoin d'être administrateur.
 3. Si Windows affiche « Windows a protégé votre ordinateur » : clique sur « Informations complémentaires », puis « Exécuter quand même ». Le fichier n'est simplement pas signé.
 
@@ -124,7 +135,7 @@ Puis trois phases (**écriture, tournage, post-production**) où tu répartis le
 ## Mises à jour
 
 Rien à faire : au lancement, l'écran titre propose **« Mettre à jour »** quand une nouvelle version sort.
-La mise à jour (≈ 10 Mo) ne remplace que les données du jeu : **tes sauvegardes, options et succès sont gardés**.
+La mise à jour (≈ 31 Mo) ne remplace que les données du jeu : **tes sauvegardes, options et succès sont gardés**.
 
 | Fichier du dépôt | À quoi il sert |
 |---|---|

@@ -1,7 +1,7 @@
 {
-  "version": "1.0.0",
-  "url": "https://raw.githubusercontent.com/ncstfr-eng/cine-garage/main/maj/Cine-Garage-MAJ-1.0.0.exe",
-  "sha256": "50695579ce3991a513d84ea862fbcbb98c08f1e60d72d41ed53bf6b137fa0b27",
-  "taille": 10170470,
-  "notes": "Nouveau : options (volumes, plein écran), 31 succès à débloquer et mises à jour automatiques."
+  "version": "1.1.0",
+  "url": "https://raw.githubusercontent.com/ncstfr-eng/cine-garage/main/maj/Cine-Garage-MAJ-1.1.0.exe",
+  "sha256": "5659ee3621f1fa7141c3b0637e0762fd180c17c4b1a0de53d8f70d7aae111061",
+  "taille": 32436548,
+  "notes": "Nouveau : taille de la fenêtre dans les Options (et F11 pour le plein écran), le jeu démarre en plein écran, nouveaux décors du siège et du campus, nouvelles musiques (entrepôt, siège, campus, succès, échec). Corrigé : la musique ne redémarre plus quand on change le volume, et les fenêtres ne clignotent plus."
 }
