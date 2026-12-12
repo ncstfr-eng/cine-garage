@@ -1,22 +1,140 @@
-# Ciné-Garage
+<p align="center">
+  <img src="docs/icon.png" width="128" alt="Icône de Ciné-Garage">
+</p>
 
-**Du garage de location de DVD au géant mondial du streaming.** Un jeu de gestion Théo Games pour Windows.
+<h1 align="center">Ciné-Garage</h1>
 
-## Télécharger le jeu (version 1.0.0)
+<p align="center">
+  <b>Du garage de location de DVD au géant mondial du streaming.</b><br>
+  Un jeu de gestion <b>Théo Games</b> pour Windows · 1998 → 2026 · 4 ères · 31 succès
+</p>
 
-1. **[Télécharger Cine-Garage-Installation.exe](https://github.com/ncstfr-eng/cine-garage/raw/main/telecharger/Cine-Garage-Installation.exe)** (36 Mo). Le lien donne toujours la dernière version.
-2. Lance le fichier téléchargé et suis l'assistant (pas besoin d'être administrateur).
-3. Si Windows affiche « Windows a protégé votre ordinateur » : « Informations complémentaires » → « Exécuter quand même » (le fichier n'est pas signé).
+<p align="center">
+  <a href="https://github.com/ncstfr-eng/cine-garage/raw/main/telecharger/Cine-Garage-Installation.exe"><b>⬇ Télécharger le jeu (Windows, 36 Mo)</b></a>
+</p>
+
+<p align="center">
+  <img src="docs/01_titre.jpg" width="900" alt="Écran titre de Ciné-Garage">
+</p>
+
+---
+
+## Le pitch
+
+Nous sommes en **1998**. Tu ouvres un petit vidéoclub dans ton garage, avec 2 000 € et une vingtaine de DVD.
+Achète les bons films au bon prix, rends tes clients heureux, recrute une équipe… et traverse **28 ans** d'histoire du cinéma à la maison :
+la location par courrier, l'arrivée du streaming, la conquête du monde, puis tes propres films et séries, jusqu'aux grandes cérémonies de statuettes.
+
+- 🎬 **4 ères** avec leur décor, leurs règles et leurs applications
+- 🖥️ **Un vrai petit ordinateur** dans le jeu, qui se modernise avec les années
+- 📈 **Une économie vivante** : demande, saisons, tendances, concurrents, crises et événements
+- ⭐ **Des critiques**, des avis clients, des actualités et des statuettes
+- 🏆 **31 succès** à débloquer, dont 6 secrets
+- 🎚️ **3 difficultés** : Facile, Normal ou Difficile
+
+---
+
+## Quatre ères, quatre métiers
+
+<p align="center">
+  <img src="docs/eres.jpg" width="900" alt="Les 4 ères : garage, entrepôt, Tour Horizon, campus">
+</p>
+
+| Ère | Où | Ce que tu fais |
+|---|---|---|
+| **1 · 1998** | **Le garage** | Tu achètes des DVD sur Internet, fixes les prix et les durées de location, et tu lis les avis de tes clients. Chaque film loué rapporte des points de recherche pour débloquer de nouveaux genres. |
+| **2 · 2003** | **L'entrepôt** | La location par courrier ! Tu recrutes des préparateurs, des magasiniers et des cinéphiles, tu les formes, et tu lances tes premières campagnes de pub. |
+| **3 · 2010** | **La Tour Horizon** | Le streaming commence. Tu achètes des licences de films, construis ta plateforme (HD, 4K, profils, téléchargement…), crées jusqu'à **3 offres d'abonnement** et ouvres le service pays après pays. |
+| **4 · 2016** | **Le campus** | Ton propre studio : courts métrages, séries, puis films et blockbusters. Écriture, tournage, post-production… puis le verdict des critiques et du box-office. |
+
+---
+
+## Le bureau : ton quartier général
+
+Tout se gère depuis l'ordinateur du bureau. Il change avec son époque : **Théo OS 98**, puis **Théo OS XB** en 2005, puis **Théo OS 10** en 2015.
+
+<p align="center">
+  <img src="docs/bureaux.jpg" width="900" alt="Les trois bureaux : Théo OS 98, XB et 10">
+</p>
+
+| Application | Dès | À quoi elle sert |
+|---|---|---|
+| 🌐 **Internet** | Ère 1 | Le site **DVDiscount 98** : acheter des DVD, au prix du moment (il suit la demande) |
+| 📦 **Stock DVD / Catalogue** | Ère 1 | Prix et durée de location de chaque film, puis tes licences de streaming |
+| 💡 **Recherche** | Ère 1 | Dépenser tes points pour débloquer de nouveaux genres (science-fiction, super-héros…) |
+| 💬 **Avis clients** | Ère 1 | Le livre d'or : ce que les clients pensent de toi, étoile par étoile |
+| 🎓 **Formation** | Ère 1 | Te former (négociation, accueil, étude de marché…) puis former ton équipe |
+| 🏠 **Immobilier** | Ère 2 | Trouver un local plus grand et déménager |
+| 📇 **Recrutement** | Ère 2 | Les petites annonces : embaucher, augmenter, licencier |
+| 📺 **Plateforme** | Ère 3 | Construire ta plateforme de streaming et ses 23 fonctionnalités |
+| 🗺️ **Monde** | Ère 3 | Une vraie carte du monde pour ouvrir ton service dans de nouveaux pays |
+| 🎟️ **Abonnements** | Ère 3 | Jusqu'à 3 offres, avec prix et options (4K, écrans, pub, essai gratuit, sport…) |
+| 🎬 **Studio** | Ère 4 | Lancer une production, choisir l'équipe, suivre le tournage |
+| 🧪 **Labo** | Ère 4 | Débloquer de nouveaux formats et des options de tournage |
+
+### En images
+
+| | |
+|---|---|
+| <img src="docs/12_app_internet.jpg" alt="DVDiscount 98"><br>**Internet** : le site DVDiscount 98 | <img src="docs/13_app_stock.jpg" alt="Stock DVD"><br>**Stock DVD** : prix et durée de chaque film |
+| <img src="docs/14_app_avis.jpg" alt="Avis clients"><br>**Avis clients** : le livre d'or | <img src="docs/15_app_recherche.jpg" alt="Recherche"><br>**Recherche** : de nouveaux genres à débloquer |
+| <img src="docs/22_app_recrutement.jpg" alt="Recrutement"><br>**Recrutement** : ton équipe et les candidats | <img src="docs/23_app_formation.jpg" alt="Formation"><br>**Formation** : pour toi et tes employés |
+| <img src="docs/24_app_immobilier.jpg" alt="Immobilier"><br>**Immobilier** : le prochain déménagement | <img src="docs/31_app_plateforme.jpg" alt="Plateforme"><br>**Plateforme** : serveurs et fonctionnalités |
+| <img src="docs/32_app_abonnements.jpg" alt="Abonnements"><br>**Abonnements** : 3 offres et 20 options | <img src="docs/33_app_monde.jpg" alt="Monde"><br>**Monde** : ouvrir de nouveaux pays |
+| <img src="docs/34_app_catalogue.jpg" alt="Catalogue"><br>**Catalogue** : tes licences de films | <img src="docs/45_app_labo.jpg" alt="Labo"><br>**Labo** : formats et options de tournage |
+
+---
+
+## Silence, on tourne !
+
+À l'ère 4, tu produis tes propres films et séries : un titre, un format, un thème, un genre et un public.
+Puis trois phases (**écriture, tournage, post-production**) où tu répartis le travail de ton équipe et choisis tes options.
+À la sortie, quatre critiques donnent leur note… et les meilleures productions repartent avec des **statuettes**.
+
+| | |
+|---|---|
+| <img src="docs/41_studio_phase.jpg" alt="Phase d'écriture"><br>**Une phase de production** : curseurs, équipe et options | <img src="docs/42_critiques.jpg" alt="Critiques"><br>**Le verdict des critiques** |
+| <img src="docs/44_app_studio.jpg" alt="Studio"><br>**Le Studio** : nouveaux projets et productions sorties | <img src="docs/40_ere4_campus_tournage.jpg" alt="Tournage au campus"><br>**Le campus** en plein tournage |
+
+---
+
+## Succès et options
+
+| | |
+|---|---|
+| <img src="docs/50_succes.jpg" alt="Succès"><br>**31 succès**, du « Premier carton » à la « Légende d'Hollywood ». Ils restent débloqués d'une partie à l'autre. | <img src="docs/51_options.jpg" alt="Options"><br>**Options** : volumes, plein écran, aide, sauvegarde automatique, mises à jour |
+
+**Difficulté**, choisie au début de chaque partie :
+
+| | Facile | Normal | Difficile |
+|---|---|---|---|
+| Durée de l'ère 1 | ≈ 1 h 10 | ≈ 1 h 45 | ≈ 3 h 10 |
+| Un jour dure | 8 s | 10 s | 15 s |
+
+---
+
+## Installer le jeu
+
+1. **[Télécharge Cine-Garage-Installation.exe](https://github.com/ncstfr-eng/cine-garage/raw/main/telecharger/Cine-Garage-Installation.exe)** (36 Mo). Le lien donne toujours la dernière version.
+2. Lance le fichier et suis l'assistant. Pas besoin d'être administrateur.
+3. Si Windows affiche « Windows a protégé votre ordinateur » : clique sur « Informations complémentaires », puis « Exécuter quand même ». Le fichier n'est simplement pas signé.
+
+**Configuration** : Windows 10 ou 11, 64 bits. Le jeu est en français.
 
 ## Mises à jour
 
-Rien à faire : au lancement, l'écran titre du jeu propose « Mettre à jour » quand une nouvelle version sort.
-La mise à jour (≈ 10 Mo) ne remplace que les données du jeu. Tes sauvegardes, options et succès sont gardés.
+Rien à faire : au lancement, l'écran titre propose **« Mettre à jour »** quand une nouvelle version sort.
+La mise à jour (≈ 10 Mo) ne remplace que les données du jeu : **tes sauvegardes, options et succès sont gardés**.
 
-## Contenu du dépôt
-
-| Fichier | À quoi il sert |
+| Fichier du dépôt | À quoi il sert |
 |---|---|
-| `telecharger/Cine-Garage-Installation.exe` | L'installateur complet de la dernière version, pour les nouveaux joueurs |
+| `telecharger/Cine-Garage-Installation.exe` | L'installateur complet de la dernière version |
 | `maj/Cine-Garage-MAJ-<version>.exe` | Les mises à jour légères, téléchargées par le jeu |
 | `version.json` | La fiche que le jeu lit pour savoir s'il y a du nouveau |
+
+---
+
+<p align="center">
+  Un jeu <b>Théo Games</b> · fait avec <a href="https://godotengine.org">Godot Engine</a><br>
+  Les films, studios et plateformes du jeu sont des parodies inventées.
+</p>
