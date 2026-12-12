@@ -1,7 +1,7 @@
 {
-  "version": "1.1.0",
-  "url": "https://raw.githubusercontent.com/ncstfr-eng/cine-garage/main/maj/Cine-Garage-MAJ-1.1.0.exe",
-  "sha256": "5659ee3621f1fa7141c3b0637e0762fd180c17c4b1a0de53d8f70d7aae111061",
-  "taille": 32436548,
-  "notes": "Nouveau : taille de la fenêtre dans les Options (et F11 pour le plein écran), le jeu démarre en plein écran, nouveaux décors du siège et du campus, nouvelles musiques (entrepôt, siège, campus, succès, échec). Corrigé : la musique ne redémarre plus quand on change le volume, et les fenêtres ne clignotent plus."
+  "version": "1.1.1",
+  "url": "https://raw.githubusercontent.com/ncstfr-eng/cine-garage/main/maj/Cine-Garage-MAJ-1.1.1.exe",
+  "sha256": "2a83073d4449e1264da0f436fd4ed99a1b26d8e145b5336b621f2117a2ce708d",
+  "taille": 32437244,
+  "notes": "Corrigé : un employé envoyé en formation n'est plus dupliqué et ne reste plus immobile (il part en formation, puis revient travailler). Moins de DVD perdus : la poste en perd deux fois moins et les magasiniers protègent mieux le stock, y compris contre la fuite d'eau et la canicule."
 }

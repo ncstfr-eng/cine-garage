@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ncstfr-eng/cine-garage/raw/main/telecharger/Cine-Garage-Installation.exe"><img src="docs/v110/telecharger.png" width="360" alt="Télécharger le jeu (Windows, 57 Mo, version 1.1.0)"></a>
+  <a href="https://github.com/ncstfr-eng/cine-garage/raw/main/telecharger/Cine-Garage-Installation.exe"><img src="docs/telecharger-1.1.1.png" width="360" alt="Télécharger le jeu (Windows, 57 Mo, version 1.1.1)"></a>
 </p>
 
 <p align="center">
@@ -112,6 +112,11 @@ Puis trois phases (**écriture, tournage, post-production**) où tu répartis le
 | Un jour dure | 8 s | 10 s | 15 s |
 
 ---
+
+## Nouveautés de la version 1.1.1
+
+- **Corrigé** : un employé envoyé en formation n'est plus dupliqué et ne reste plus immobile. Il part en formation par la porte, puis revient travailler.
+- **Moins de DVD perdus** : la poste en perd deux fois moins, et les magasiniers protègent mieux le stock (jusqu'à -95 %), même contre la fuite d'eau et la canicule.
 
 ## Nouveautés de la version 1.1.0
 
