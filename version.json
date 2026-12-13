@@ -1,8 +1,12 @@
 {
-  "version": "1.2.0",
-  "url": "https://raw.githubusercontent.com/ncstfr-eng/cine-garage/main/maj/Cine-Garage-MAJ-1.2.0.exe",
-  "sha256": "22a25401d6ffb081a0d21351853387f0ead56c813798df795c3173a5e4d50b91",
-  "taille": 56034364,
-  "notes": "Sécurité renforcée : le jeu est maintenant chiffré (AES-256) avec un moteur recompilé. Le code et les données sont illisibles sans la clé. Rien ne change pour toi : tes sauvegardes, options et succès sont gardés.",
-  "signature": "bPL4fHhqSh9EC8EsyauMsM1zD8rMdukxqdXiDIvb9s/rTIsXbvVeWaeeCdQ9Mj4iup8nAQz4n+7yPJsyA8fjlw+jDxPNW+FLGFhm3MFao8PcKHzxN34X231UcxuSwND0xlVUvv4hgk7x9OAH4DhEmx0cS87RCq21rVifxSoIGjWdHueaVIcv7sGKM99/cXieR+HWy5n7bZrFZhmPTYEhk7sCpC0MLwYAQhcTKl3r8kUw7YnjDEDL0iDMpFMK+FlmucV2AB3lwzuotKXw8quxUHBsxOCeZ0n098LoQFIIqq1wVF5Riq2o90EeoN0PuxactaVxw36T8G+cX0IqkAW3I0njQC8J4Mu3njK5L+6Wt42RpcDHkKXlhzHFGzZ49Fs5AkwwuSbruHH6Kn2tY2c74oSvcLgsqcqPiyBRxQgQY8XJoWBTvIyCxo9eeWC7PsJUJ3goKA7lnHeSXOYavN5RWqko4Zp4AI1yyA1eQq33beyjITgYtHYzyPE2j48M7yRJ"
+  "version": "1.3.0",
+  "notes": "Les mises à jour automatiques fonctionnent maintenant aussi sous Linux : le jeu se met à jour et redémarre tout seul, comme sous Windows. Tes sauvegardes, options et succès sont gardés.",
+  "url": "https://raw.githubusercontent.com/ncstfr-eng/cine-garage/main/maj/Cine-Garage-MAJ-1.3.0.exe",
+  "sha256": "2171b7b269aa1a92ddd03ed98d0d1cf84ea538f3eb4c4d73bac314cc362ff35e",
+  "taille": 33752662,
+  "signature": "CwA/mn9GLe4p1M3qURls64F0qfNvQwRC7/nSYWM2TWa4fpwkAmL9kWQ9VOlHEvyvIn1ffjP2xO+migghqn8dPfwUoXl2rBRm0DuAcnClO0lXRuANY+NQ2fQrHnW9PFBqWHLr8DNWv89SwYQwRlXZkdSoS8BG3ReIBBcZYULTVeW1Bnp9YlbkcTCZaA1SBi+GVAEsaEOze5sGgz/lmqFLDXA0W5f0fz2xO8VDPw3arMIN/ark9otgcCv8tSIjVU8TRgB3RRvgR0R+fC+IhkPoo64+pWNFVlqaTtLkAOHYbU8JbZsdwRHzdYPa2PJuZGQuuuDTrFh4h4zbIXQeOVUw3ZnldBdbbIQ9e3qiXx9xzLX9ieesr+ujY/BEKif9XEzltQi5FnrKRPo84qo9AHCtpavhRzC5TYJbZ1bl52XOp/5A0azaqwq0W4X33eHsPMFYqW2uhhUaALVPx44jmrAl8DxUmozyqR2Fh1+IiIVz1rKHzv+IJKgMY2OQ9yLafTTe",
+  "linux_url": "https://raw.githubusercontent.com/ncstfr-eng/cine-garage/main/maj/Cine-Garage-Linux-1.3.0.zip",
+  "linux_sha256": "c51eabfb4250091ce0525d7d5e93ea2a234f2e22c36246ae56f52b879e932ba3",
+  "linux_taille": 67946914,
+  "linux_signature": "FZSTG5OvLmyuZw7oVp8oCA6z7uZU4RIA162xZH/RElzwd3fau5eIWYbCyV/f6Jgv0oqqUHIIvih1jL4r6HPIO/4tscPrO3l2CbNzG9i9EUzthdAV4eo6fIThiutpzoDA6NVSRgKuWiTzLdjIOyvPw4MG+BPSMyGySffliXVYQhSXcVPiqlw6QKAt8433oYzLYfn6ACYXpG7G53sTVL1BSVBtZEzzI7mObxeHhlmCobRtviMJFkpHP6tEZY45LqL+8VzEFNEjI5WQGfSc5xJ7n7QsjW3MO+55j8VCdXiV7XOhiMSdxvDbz6+OCuRcNh8RzNPW/nCjhrEoj/wHUZMmj13wTJePl1w+8TaXhaAyk28J98ZwnyutCIaA0ehLJO87XlnjvjbaA9Lb8fTWdZLvSF6lwTl7KmX6W7WXzHjXl8klCIVWaj8ESQB83dor1xmfRnlFm1koQ3rVJZpqMk64vJ840idhlKTPbRIE1x1ufnJPTbMs+wApx1x5gwauYnO2"
 }

@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ncstfr-eng/cine-garage/raw/main/telecharger/Cine-Garage-Installation.exe"><img src="docs/telecharger-1.2.0.png" width="360" alt="Télécharger le jeu (Windows, 57 Mo, version 1.2.0)"></a>
+  <a href="https://github.com/ncstfr-eng/cine-garage/raw/main/telecharger/Cine-Garage-Installation.exe"><img src="docs/telecharger-1.3.0.png" width="360" alt="Télécharger le jeu (Windows, 57 Mo, version 1.3.0)"></a>
 </p>
 
 <p align="center">
@@ -113,6 +113,10 @@ Puis trois phases (**écriture, tournage, post-production**) où tu répartis le
 
 ---
 
+## Nouveautés de la version 1.3.0
+
+- **Mises à jour automatiques sous Linux** : comme sous Windows, le jeu se met à jour et redémarre tout seul quand une nouvelle version sort. (Pour en profiter, les joueurs Linux en 1.2.0 téléchargent une dernière fois la 1.3.0 à la main ; ensuite tout est automatique.)
+
 ## Nouveautés de la version 1.2.0
 
 - **Jeu protégé** : le contenu est chiffré (AES-256) et le moteur est recompilé maison. Le code et les données ne sont plus lisibles sans la clé. Rien ne change pour toi, et tes sauvegardes, options et succès sont gardés.
@@ -154,7 +158,7 @@ chmod +x Cine-Garage.x86_64
 ./Cine-Garage.x86_64
 ```
 
-Tout tient dans un seul fichier. Les mises à jour automatiques ne concernent que la version Windows : sur Linux, retélécharge la dernière version ici quand il y en a une.
+Tout tient dans un seul fichier. À partir de la 1.3.0, le jeu se met à jour tout seul sous Linux aussi (comme sous Windows).
 
 ## Mises à jour
 
