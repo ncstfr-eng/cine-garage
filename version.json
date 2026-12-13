@@ -1,7 +1,8 @@
 {
-  "version": "1.1.1",
-  "url": "https://raw.githubusercontent.com/ncstfr-eng/cine-garage/main/maj/Cine-Garage-MAJ-1.1.1.exe",
-  "sha256": "2a83073d4449e1264da0f436fd4ed99a1b26d8e145b5336b621f2117a2ce708d",
-  "taille": 32437244,
-  "notes": "Corrigé : un employé envoyé en formation n'est plus dupliqué et ne reste plus immobile (il part en formation, puis revient travailler). Moins de DVD perdus : la poste en perd deux fois moins et les magasiniers protègent mieux le stock, y compris contre la fuite d'eau et la canicule."
+  "version": "1.1.2",
+  "url": "https://raw.githubusercontent.com/ncstfr-eng/cine-garage/main/maj/Cine-Garage-MAJ-1.1.2.exe",
+  "sha256": "a426a6a2a31a7499f0f8665f9c8a1980c10b7e6457a2b22fc445805775cae454",
+  "taille": 32439782,
+  "notes": "Sécurité : les mises à jour sont maintenant signées et vérifiées par le jeu avant d'être installées.",
+  "signature": "NBCGB1sSZgfPFgUmRz91Xu9QeaSpckVeE1UQwdWw53SC3kpnT4JxhmDkQiDR+CQu8dMJVKj1NfCFCV4K4l0E3NSXKKTqkOZwbgd0elElERv6rYYlI/6CvpJfWZBnHzJKwAlmFd6Ks7TXgSAR3lXG1MOYmQ994nKqVpKBipVv5q52Rxd70Yhjv69Dhz8M0OLTWtE67WjH4J6zwEPKYSP19lBnKwzLg4By4LOhlgnh/S6Sj/j+X4V/csu6KQfkXhxH2ZpPvMvXPEzq03g+mHDdFclPRj/jeq/rny08v4k7kLOZrF4YzkyXl20BzcJVLPMXveq+WEKXtmNSBNmNxUon/rNQ4mPWJ0eswCSK8XfSzvP5vkHcREbnZMCvqjggWZRA4bD4hxVYs3Ei8FIY3Tg25mE4tKEI6QPoTwKYGAjlpYK0Q+Gj/hkFg839Fx7GY4esHwcGuT62gBit7EeuMN7jK3X/Uq6egqYmaTgHM+WrUyZYRgd/Rc9y9cx/7fMxFGWW"
 }

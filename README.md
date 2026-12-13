@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ncstfr-eng/cine-garage/raw/main/telecharger/Cine-Garage-Installation.exe"><img src="docs/telecharger-1.1.1.png" width="360" alt="Télécharger le jeu (Windows, 57 Mo, version 1.1.1)"></a>
+  <a href="https://github.com/ncstfr-eng/cine-garage/raw/main/telecharger/Cine-Garage-Installation.exe"><img src="docs/telecharger-1.1.2.png" width="360" alt="Télécharger le jeu (Windows, 57 Mo, version 1.1.2)"></a>
 </p>
 
 <p align="center">
@@ -112,6 +112,10 @@ Puis trois phases (**écriture, tournage, post-production**) où tu répartis le
 | Un jour dure | 8 s | 10 s | 15 s |
 
 ---
+
+## Nouveautés de la version 1.1.2
+
+- **Sécurité** : les mises à jour sont signées. Le jeu vérifie la signature, l'adresse et l'empreinte du fichier avant d'installer quoi que ce soit.
 
 ## Nouveautés de la version 1.1.1
 
