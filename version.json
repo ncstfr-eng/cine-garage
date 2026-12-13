@@ -1,8 +1,8 @@
 {
-  "version": "1.1.2",
-  "url": "https://raw.githubusercontent.com/ncstfr-eng/cine-garage/main/maj/Cine-Garage-MAJ-1.1.2.exe",
-  "sha256": "a426a6a2a31a7499f0f8665f9c8a1980c10b7e6457a2b22fc445805775cae454",
-  "taille": 32439782,
-  "notes": "Sécurité : les mises à jour sont maintenant signées et vérifiées par le jeu avant d'être installées.",
-  "signature": "NBCGB1sSZgfPFgUmRz91Xu9QeaSpckVeE1UQwdWw53SC3kpnT4JxhmDkQiDR+CQu8dMJVKj1NfCFCV4K4l0E3NSXKKTqkOZwbgd0elElERv6rYYlI/6CvpJfWZBnHzJKwAlmFd6Ks7TXgSAR3lXG1MOYmQ994nKqVpKBipVv5q52Rxd70Yhjv69Dhz8M0OLTWtE67WjH4J6zwEPKYSP19lBnKwzLg4By4LOhlgnh/S6Sj/j+X4V/csu6KQfkXhxH2ZpPvMvXPEzq03g+mHDdFclPRj/jeq/rny08v4k7kLOZrF4YzkyXl20BzcJVLPMXveq+WEKXtmNSBNmNxUon/rNQ4mPWJ0eswCSK8XfSzvP5vkHcREbnZMCvqjggWZRA4bD4hxVYs3Ei8FIY3Tg25mE4tKEI6QPoTwKYGAjlpYK0Q+Gj/hkFg839Fx7GY4esHwcGuT62gBit7EeuMN7jK3X/Uq6egqYmaTgHM+WrUyZYRgd/Rc9y9cx/7fMxFGWW"
+  "version": "1.2.0",
+  "url": "https://raw.githubusercontent.com/ncstfr-eng/cine-garage/main/maj/Cine-Garage-MAJ-1.2.0.exe",
+  "sha256": "22a25401d6ffb081a0d21351853387f0ead56c813798df795c3173a5e4d50b91",
+  "taille": 56034364,
+  "notes": "Sécurité renforcée : le jeu est maintenant chiffré (AES-256) avec un moteur recompilé. Le code et les données sont illisibles sans la clé. Rien ne change pour toi : tes sauvegardes, options et succès sont gardés.",
+  "signature": "bPL4fHhqSh9EC8EsyauMsM1zD8rMdukxqdXiDIvb9s/rTIsXbvVeWaeeCdQ9Mj4iup8nAQz4n+7yPJsyA8fjlw+jDxPNW+FLGFhm3MFao8PcKHzxN34X231UcxuSwND0xlVUvv4hgk7x9OAH4DhEmx0cS87RCq21rVifxSoIGjWdHueaVIcv7sGKM99/cXieR+HWy5n7bZrFZhmPTYEhk7sCpC0MLwYAQhcTKl3r8kUw7YnjDEDL0iDMpFMK+FlmucV2AB3lwzuotKXw8quxUHBsxOCeZ0n098LoQFIIqq1wVF5Riq2o90EeoN0PuxactaVxw36T8G+cX0IqkAW3I0njQC8J4Mu3njK5L+6Wt42RpcDHkKXlhzHFGzZ49Fs5AkwwuSbruHH6Kn2tY2c74oSvcLgsqcqPiyBRxQgQY8XJoWBTvIyCxo9eeWC7PsJUJ3goKA7lnHeSXOYavN5RWqko4Zp4AI1yyA1eQq33beyjITgYtHYzyPE2j48M7yRJ"
 }

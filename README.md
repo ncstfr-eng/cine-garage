@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ncstfr-eng/cine-garage/raw/main/telecharger/Cine-Garage-Installation.exe"><img src="docs/telecharger-1.1.2.png" width="360" alt="Télécharger le jeu (Windows, 57 Mo, version 1.1.2)"></a>
+  <a href="https://github.com/ncstfr-eng/cine-garage/raw/main/telecharger/Cine-Garage-Installation.exe"><img src="docs/telecharger-1.2.0.png" width="360" alt="Télécharger le jeu (Windows, 57 Mo, version 1.2.0)"></a>
 </p>
 
 <p align="center">
@@ -113,6 +113,10 @@ Puis trois phases (**écriture, tournage, post-production**) où tu répartis le
 
 ---
 
+## Nouveautés de la version 1.2.0
+
+- **Jeu protégé** : le contenu est chiffré (AES-256) et le moteur est recompilé maison. Le code et les données ne sont plus lisibles sans la clé. Rien ne change pour toi, et tes sauvegardes, options et succès sont gardés.
+
 ## Nouveautés de la version 1.1.2
 
 - **Sécurité** : les mises à jour sont signées. Le jeu vérifie la signature, l'adresse et l'empreinte du fichier avant d'installer quoi que ce soit.
@@ -135,7 +139,7 @@ Puis trois phases (**écriture, tournage, post-production**) où tu répartis le
 
 ## Installer le jeu
 
-1. **[Télécharge Cine-Garage-Installation.exe](https://github.com/ncstfr-eng/cine-garage/raw/main/telecharger/Cine-Garage-Installation.exe)** (57 Mo). Le lien donne toujours la dernière version.
+1. **[Télécharge Cine-Garage-Installation.exe](https://github.com/ncstfr-eng/cine-garage/raw/main/telecharger/Cine-Garage-Installation.exe)** (54 Mo). Le lien donne toujours la dernière version.
 2. Lance le fichier et suis l'assistant. Pas besoin d'être administrateur.
 3. Si Windows affiche « Windows a protégé votre ordinateur » : clique sur « Informations complémentaires », puis « Exécuter quand même ». Le fichier n'est simplement pas signé.
 
@@ -144,7 +148,7 @@ Puis trois phases (**écriture, tournage, post-production**) où tu répartis le
 ## Mises à jour
 
 Rien à faire : au lancement, l'écran titre propose **« Mettre à jour »** quand une nouvelle version sort.
-La mise à jour (≈ 31 Mo) ne remplace que les données du jeu : **tes sauvegardes, options et succès sont gardés**.
+La mise à jour (≈ 54 Mo pour cette version, car elle met aussi le moteur à jour) ne remplace que les données du jeu : **tes sauvegardes, options et succès sont gardés**.
 
 | Fichier du dépôt | À quoi il sert |
 |---|---|
