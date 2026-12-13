@@ -6,11 +6,11 @@
 
 <p align="center">
   <b>Du garage de location de DVD au géant mondial du streaming.</b><br>
-  Un jeu de gestion <b>Théo Games</b> pour Windows · 1998 → 2026 · 4 ères · 31 succès
+  Un jeu de gestion <b>Théo Games</b> pour Windows et Linux · en français et en anglais · 1998 → 2026 · 4 ères · 31 succès
 </p>
 
 <p align="center">
-  <a href="https://github.com/ncstfr-eng/cine-garage/raw/main/telecharger/Cine-Garage-Installation.exe"><img src="docs/telecharger-1.3.0.png" width="360" alt="Télécharger le jeu (Windows, 57 Mo, version 1.3.0)"></a>
+  <a href="https://github.com/ncstfr-eng/cine-garage/raw/main/telecharger/Cine-Garage-Installation.exe"><img src="docs/telecharger-1.4.0.png" width="360" alt="Télécharger le jeu (Windows, 54 Mo, version 1.4.0)"></a>
 </p>
 
 <p align="center">
@@ -113,6 +113,10 @@ Puis trois phases (**écriture, tournage, post-production**) où tu répartis le
 
 ---
 
+## Nouveautés de la version 1.4.0
+
+- **Le jeu est maintenant disponible en anglais !** Le français reste là : on choisit la langue dans les Options (bouton Menu), et on peut basculer à tout moment. Tes sauvegardes, options et succès sont gardés.
+
 ## Nouveautés de la version 1.3.0
 
 - **Mises à jour automatiques sous Linux** : comme sous Windows, le jeu se met à jour et redémarre tout seul quand une nouvelle version sort. (Pour en profiter, les joueurs Linux en 1.2.0 téléchargent une dernière fois la 1.3.0 à la main ; ensuite tout est automatique.)
@@ -147,7 +151,7 @@ Puis trois phases (**écriture, tournage, post-production**) où tu répartis le
 2. Lance le fichier et suis l'assistant. Pas besoin d'être administrateur.
 3. Si Windows affiche « Windows a protégé votre ordinateur » : clique sur « Informations complémentaires », puis « Exécuter quand même ». Le fichier n'est simplement pas signé.
 
-**Configuration** : Windows 10 ou 11, 64 bits. Le jeu est en français.
+**Configuration** : Windows 10 ou 11, 64 bits. Le jeu est en français et en anglais (au choix dans les Options).
 
 ### Sous Linux
 

@@ -1,12 +1,12 @@
 {
-  "version": "1.3.0",
-  "notes": "Les mises à jour automatiques fonctionnent maintenant aussi sous Linux : le jeu se met à jour et redémarre tout seul, comme sous Windows. Tes sauvegardes, options et succès sont gardés.",
-  "url": "https://raw.githubusercontent.com/ncstfr-eng/cine-garage/main/maj/Cine-Garage-MAJ-1.3.0.exe",
-  "sha256": "2171b7b269aa1a92ddd03ed98d0d1cf84ea538f3eb4c4d73bac314cc362ff35e",
-  "taille": 33752662,
-  "signature": "CwA/mn9GLe4p1M3qURls64F0qfNvQwRC7/nSYWM2TWa4fpwkAmL9kWQ9VOlHEvyvIn1ffjP2xO+migghqn8dPfwUoXl2rBRm0DuAcnClO0lXRuANY+NQ2fQrHnW9PFBqWHLr8DNWv89SwYQwRlXZkdSoS8BG3ReIBBcZYULTVeW1Bnp9YlbkcTCZaA1SBi+GVAEsaEOze5sGgz/lmqFLDXA0W5f0fz2xO8VDPw3arMIN/ark9otgcCv8tSIjVU8TRgB3RRvgR0R+fC+IhkPoo64+pWNFVlqaTtLkAOHYbU8JbZsdwRHzdYPa2PJuZGQuuuDTrFh4h4zbIXQeOVUw3ZnldBdbbIQ9e3qiXx9xzLX9ieesr+ujY/BEKif9XEzltQi5FnrKRPo84qo9AHCtpavhRzC5TYJbZ1bl52XOp/5A0azaqwq0W4X33eHsPMFYqW2uhhUaALVPx44jmrAl8DxUmozyqR2Fh1+IiIVz1rKHzv+IJKgMY2OQ9yLafTTe",
-  "linux_url": "https://raw.githubusercontent.com/ncstfr-eng/cine-garage/main/maj/Cine-Garage-Linux-1.3.0.zip",
-  "linux_sha256": "c51eabfb4250091ce0525d7d5e93ea2a234f2e22c36246ae56f52b879e932ba3",
-  "linux_taille": 67946914,
-  "linux_signature": "FZSTG5OvLmyuZw7oVp8oCA6z7uZU4RIA162xZH/RElzwd3fau5eIWYbCyV/f6Jgv0oqqUHIIvih1jL4r6HPIO/4tscPrO3l2CbNzG9i9EUzthdAV4eo6fIThiutpzoDA6NVSRgKuWiTzLdjIOyvPw4MG+BPSMyGySffliXVYQhSXcVPiqlw6QKAt8433oYzLYfn6ACYXpG7G53sTVL1BSVBtZEzzI7mObxeHhlmCobRtviMJFkpHP6tEZY45LqL+8VzEFNEjI5WQGfSc5xJ7n7QsjW3MO+55j8VCdXiV7XOhiMSdxvDbz6+OCuRcNh8RzNPW/nCjhrEoj/wHUZMmj13wTJePl1w+8TaXhaAyk28J98ZwnyutCIaA0ehLJO87XlnjvjbaA9Lb8fTWdZLvSF6lwTl7KmX6W7WXzHjXl8klCIVWaj8ESQB83dor1xmfRnlFm1koQ3rVJZpqMk64vJ840idhlKTPbRIE1x1ufnJPTbMs+wApx1x5gwauYnO2"
+  "version": "1.4.0",
+  "notes": "Nouveau : le jeu est maintenant disponible en anglais ! Choisis la langue dans les Options (bouton Menu). Tes sauvegardes, options et succès sont gardés.\n\nNew: the game is now available in English! Pick the language in the Options (Menu button). Your saves, options and achievements are kept.",
+  "url": "https://raw.githubusercontent.com/ncstfr-eng/cine-garage/main/maj/Cine-Garage-MAJ-1.4.0.exe",
+  "sha256": "4598f29a31ef321d4899e1c357d59998b298f56e2f22df3f90923d0695548716",
+  "taille": 33869244,
+  "signature": "JAvGCaMIMiin/lZ6tfm+JYSjWvNOxLye6Z9c+wYR20Iq4MfCYaA1qk02oQ1PVMdxi4TXZ8wVVKoT32/v5sKObCll9P680YcQ9JCSq4z51tQYwo53UDAo8CcgSs6c9VB2lRbVHCS8A6VTeBef7FG5uOmIO2gDUHG3Owzdts3R6verR1FGzEWBnfQucrmz+EP+2h3bqNRJ2jyfM0f4MKQs/6QYzmeaD6otvNdqj6hfPC1TY1blXqwMmN6E9snjTjj7SicMsekRA0qH46EgmrJKNbBXEZjmgsKXjpejpWLyGaA2klk6Qb8dR5Wdw8+vKcz1AWSTv3LJGGSKU7NUGWGhzworEotAQ78DMftr1dLrM4G6Wed1s7v2KdXnL/7hQ8JQBpSKMn2dcYb6vT7w81lQoa7xOQAtytZ1DH087YLWoJ1EdLmxndTPGT/+ggHDYKTHJS98HgWX9z7xOltTNa7HYGxOOinTy1Ulg/IeP3h0GQVYKOffiuznbCoGN85YdZg4",
+  "linux_url": "https://raw.githubusercontent.com/ncstfr-eng/cine-garage/main/maj/Cine-Garage-Linux-1.4.0.zip",
+  "linux_sha256": "3eac084b3caea13992a4e4348589ec91e5b88f19bb0cb841fa5a4fc53bf1116c",
+  "linux_taille": 68062480,
+  "linux_signature": "Iq7pc4cVRd6IlDWC4qnYwxeGMugUKrJLkzUIK3yjzTHLfSfhjGwJ124V99B6abJRFCv12JL1XwXR7yr7OS0aHwcNGc0lwkw76fQwHn82zqkLcXSNXOfSYIqdMs1UAOaXZa9AEtkcxgHn8dnas0PDzA6lFmnqAGklqsx0b7ceAU1ZYaitV7RYryi8WPkEypux30vfKdPws5+HjuLY7FWGf4ZwVRMScSKmW1GtOzfjrC8hyGdWw1OeNv0SiqSqtwCK1H2GEO9JaWNiNRzu6e4HttU2X/eM8ZESHqiyWK75I67ak17OYcHv8BhJtSP4DDugtygKiJWti5b0kPsmLohZe1RZKrOZpXMFBluYb/2kZmtKPipShPo2/najoK1oH/mKHbOhip05DcVWLom8FScEms+rQSgs50LXsxHllXv44n0jhcOZeKj58sKQueEmgiXT/VrxTHLN2Hhmkw4JvLpfhuTLL/263LekCmgfFqzprpiWH9PCgsIp3VKW5wxBhJ4k"
 }
