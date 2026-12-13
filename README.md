@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ncstfr-eng/cine-garage/raw/main/telecharger/Cine-Garage-Installation.exe"><img src="docs/telecharger-1.4.0.png" width="360" alt="Télécharger le jeu (Windows, 54 Mo, version 1.4.0)"></a>
+  <a href="https://github.com/ncstfr-eng/cine-garage/raw/main/telecharger/Cine-Garage-Installation.exe"><img src="docs/telecharger-1.4.1.png" width="360" alt="Télécharger le jeu (Windows, 54 Mo, version 1.4.1)"></a>
 </p>
 
 <p align="center">
@@ -112,6 +112,10 @@ Puis trois phases (**écriture, tournage, post-production**) où tu répartis le
 | Un jour dure | 8 s | 10 s | 15 s |
 
 ---
+
+## Nouveautés de la version 1.4.1
+
+- **Équilibrage du streaming : un catalogue complet retient enfin tes abonnés.** Les films que tu ne peux pas licencier (topic pas encore débloqué au Labo, ou genre réservé par un concurrent) ne te font plus perdre d'abonnés — rien à te reprocher. Quand tu possèdes tout ce que tu peux licencier, la perte « contenu » fond et tu repars à la hausse.
 
 ## Nouveautés de la version 1.4.0
 
