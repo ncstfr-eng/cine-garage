@@ -145,6 +145,17 @@ Puis trois phases (**écriture, tournage, post-production**) où tu répartis le
 
 **Configuration** : Windows 10 ou 11, 64 bits. Le jeu est en français.
 
+### Sous Linux
+
+**[Télécharge Cine-Garage-Linux.zip](https://github.com/ncstfr-eng/cine-garage/raw/main/telecharger/Cine-Garage-Linux.zip)** (64 bits). Décompresse-le, puis dans un terminal :
+
+```
+chmod +x Cine-Garage.x86_64
+./Cine-Garage.x86_64
+```
+
+Tout tient dans un seul fichier. Les mises à jour automatiques ne concernent que la version Windows : sur Linux, retélécharge la dernière version ici quand il y en a une.
+
 ## Mises à jour
 
 Rien à faire : au lancement, l'écran titre propose **« Mettre à jour »** quand une nouvelle version sort.
