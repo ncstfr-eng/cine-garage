@@ -1,12 +1,16 @@
 {
-  "version": "1.4.2",
-  "notes": "Correctif : la mise à jour automatique sous Windows se lançait mal (« Impossible de lancer l'installateur »). C'est réparé. Rappel équilibrage : en streaming, un catalogue complet retient enfin tes abonnés.\n\nFix: the automatic update on Windows failed to launch (“Could not launch the installer”). Fixed. Balance reminder: on streaming, a complete catalog finally keeps your subscribers.",
-  "url": "https://raw.githubusercontent.com/ncstfr-eng/cine-garage/main/maj/Cine-Garage-MAJ-1.4.2.exe",
-  "sha256": "7eef18e62129bd390e21ee9301b48702afb6b0cb98bc61a00733b18207bd2dfc",
-  "taille": 33869748,
-  "signature": "YkHuKgMzETjbSTVBqMVMvMCSBO11LvQs7jcyVGeNx38jNsO9yJBHGAwobWE7fpvlT+Wa4KAuAu4I3bNU/w3qiAKpCrGNM5mYun1tgtofAdD4OKuG0dSzP5axskmP5WT6oYk+HLUtPidZxlsUqi1CJQDPkWv+cV7GoRc9vi8bAsgnL20lzLKVMVQLJdHv3W0v7pH+rc6jAYWSpYEjf29YXBFhC8DOJRqxk+Vdz0JnkTjGmG1jJaEcUEVoICch4AL66Fv+kVDcuMkGzSUx5hKtC72RFi4hG8cDdWmykstuIHnFZZtEX2CXg8QWiR0+zn4CNgDid5x0iedhoRWqjhiQ9SgMfeIOFCnI4ifjpDXyrLHYMEpIV1OhykXNL5k/e6KfuEMUKfInXncRtiG9TdgQFcM2c1MuIIqWi+XyLxOcpecB+uCPP5CysnZTo1FSF1GTP/5IKzh06v/K9MkquvaAl6h+PG4yev1mCK7JyiLkXKvOJPDo5RYpt09nA4u5YE8G",
-  "linux_url": "https://raw.githubusercontent.com/ncstfr-eng/cine-garage/main/maj/Cine-Garage-Linux-1.4.2.zip",
-  "linux_sha256": "d9feb41295403010405f69459a244c24f7b282dc4fb10d347a59fe7efd46e875",
-  "linux_taille": 68063217,
-  "linux_signature": "Ejxwbs3Vp12STQw4O/51Ii2mc3DWYLLS+dpUN9SCl1kzrFOaPJ3QgnYuxrOQbVTRIF6PUV8sHbLiss4xs8uf8VpdJoEhEhRl51bYf2k6SCMNSlmIov+ZB1mb5trQ71tHwewAD+/+/XNnu9m6Wy4VXomuKa3medMMXdS47kKBVcKggBvOG/PDCqbtozrwF9FrWDwQxkZKWZ9Ifn6d7F1/rYxzsWmCBkSH72K6RaSMoh5p/cY/LRHNBvgvtkqqJYY949JPb+ey9N46MsSaSi7ok1/p/7Z8v/3NqgOAQZemMiWGCKuoo0NKh251AfG9tWTnYnuDQM01yCL1hTacFPXk1l+lGgNn5a9v9hCSBWIBWnV//KxGsE64E3fktWL9SsxZ4j7CCpCfswa7vqj65SIdIaXPVocgbux5VPQ7dc0ey0dClzCfBfu2en7SsZOdN9/MJiD1yp1c//FC3+thgPyAsHx2pkgvRGJW7qT+cIKB2OOarLdVJ82jf4WANfTK6Amt"
+  "version": "1.4.3",
+  "notes": "Mises à jour plus fluides sous Windows : elles ne lancent plus de nouvel installateur (qui pouvait être bloqué par la sécurité de Windows). Elles remplacent simplement les données du jeu, en silence. Tes sauvegardes, options et succès sont gardés.\n\nSmoother updates on Windows: they no longer launch a new installer (which Windows security could block). They simply swap the game's data, silently. Your saves, options and achievements are kept.",
+  "url": "https://raw.githubusercontent.com/ncstfr-eng/cine-garage/main/maj/Cine-Garage-MAJ-1.4.3.exe",
+  "sha256": "151fcfa9fe677cfc0a2288f689ac6cbcdea993319bff9600e804b7f3e893698e",
+  "taille": 33871607,
+  "signature": "anhWksPgLUxwyFwHZMx5SvUVHZ6Ui08ZDmRaizaa634YBFvM2LwSjLgjyMWylNxJ6xKkPOd59TZzI303nvZ70S9/SFZKinvg0QLfVJxpBOGOlo8HecdXNKJTypXT/7viiNreeOspDlrphXTFv+aerrgMsoEUH+9tptlDfiK8rh+nlRUAMraLrwIrMDF1CTH+oqvIQ1hSLIcfGbOyArLtxp0iyNA0BC4gHCKPRB/iYi/EoeHSs1kjVoZIBoh6Ggkt9PZs5peeRxt3ZLr3kEYpTFxpFP+k/Yz8AGL1BdpTuHzSar/MC5FIBvArxMWWzugxYAYxC56RU2E6ValOYceHzw1cxbE4LIJjc9cdC012UeqWn0iUiICgv5yo6fs3ua/kZ5u8PsgXHCHWoc10WKD0pM4tCETjry+0cuFuPp0UrgJfd4hjqvjs1xF8FplSGrMsQaxskkdszBCfiN0s4sr6rXox4wWEBneqzl0+UHrFOmNOdB9xrBoWK12RuOQgwvA9",
+  "win_url": "https://raw.githubusercontent.com/ncstfr-eng/cine-garage/main/maj/Cine-Garage-Windows-1.4.3.zip",
+  "win_sha256": "5c101dd4bac5b9ea0cbee45aad2c6e1917d1676ba316883f2cadec9ed18a4029",
+  "win_taille": 33268278,
+  "win_signature": "Qb4eYAVgxK2tZRdLMvZhVwKCX0VWnkMHolSTDBmF+VSSnp0uAundNud/Z8qg+JflH9bSzP0EWQ7hf16s1nZ1ImfNk/ZDSTQQ77X32Z4fKw7dPr4hKr+TDVc7G6ARO0GLDOiQC/VeLYa2UMzIuL8wb9RCIxkFp+oDKWcY2lO5B2eS4TxG2z1wU4MNfdPVhl8iR6SQHMV4rVYlPs0mec5N0qTQLBQYrTCcEeu35OAakQS06LlNz0Tl3bZKWhKRKg1x6o7yhS5543Yhjq/KEZMdtDiSVZiyZghnupzdP2rB9C76zq47OHqJ0F7l62UoouYWKlMMmXmBvrBjV5DBiBYXo5cvOlgQlBvLPHNDqoRt+s6KcZuGWlmmxLcoRqd09Vv0pKnVxiUehHDXG9LqIG87hhR85m7WKg8usC+rxVWsbwrXuZJX9f+2Dd896mIJ0WRwXEsXH8DETQ4ZQ2WtzHQj2SYpTzOi/J/fTDiwWYcaE4taeBt6THs9S5PCGXn05h/j",
+  "linux_url": "https://raw.githubusercontent.com/ncstfr-eng/cine-garage/main/maj/Cine-Garage-Linux-1.4.3.zip",
+  "linux_sha256": "d2eb2c84b1983037cc8f19e8aac5e63b0a450d03a031f21552b47581ac8ac389",
+  "linux_taille": 68064485,
+  "linux_signature": "OsbvoLTyp1wE1/eQkj3QAv0LDErxr9O8etsKYb852PHLsheL60XuOxu5wuXE6T9sIDXBVTkc479dvrZA71KtkG/+sCbshxrYaGc3JJK694OPbtLSvDQ5n1rDYYuhvLejd28knfqfMUTKIBYUkIMwT87BjOR/MIALFvLlknbz9VlWZaXceORiPlfO0lsBJBOaNh5eRsRugLV0xVS5TnGKyW2ZAEdyzNTufN4djbj7UENvlOb5VbCN2VBT1FTYZn8Ee74eF5A+gI1JLkJ09QDJOkhVfdS0sKBM6+GsCd3G35NbBypAPZI5sEwrS0Tih6lVoxBbhOYduHzx2R+EN9xHGKsyB8TVtcx+ku8qS4i86lTcMxFHeFXvuwb4OnF8DaoTHYxML0jZqNrLZgJvsCBWSEGEcUKhxla3VQSdN5iAhRVkYL5rGnN+QU1g7NviQCSQ5dqRRQPu5ktKqhB67alaJ5zUCTVoKL1zZ6KfRld7ZmJ098dMk20d9gHNGAE5feeT"
 }

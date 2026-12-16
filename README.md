@@ -10,12 +10,21 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ncstfr-eng/cine-garage/raw/main/telecharger/Cine-Garage-Installation.exe"><img src="docs/telecharger-1.4.2.png" width="360" alt="Télécharger le jeu (Windows, 54 Mo, version 1.4.2)"></a>
+  <a href="https://github.com/ncstfr-eng/cine-garage/raw/main/telecharger/Cine-Garage-Installation.exe"><img src="docs/telecharger-1.4.3.png" width="360" alt="Télécharger le jeu (Windows, 54 Mo, version 1.4.3)"></a>
 </p>
 
 <p align="center">
   <img src="docs/v110/01_titre.jpg" width="900" alt="Écran titre de Ciné-Garage">
 </p>
+
+> ### 🛡️ Si Windows bloque l'installation
+>
+> Le jeu est sûr, mais il n'est pas signé par un certificat payant : Windows se méfie donc des programmes qu'il ne connaît pas. Selon ton PC, deux cas :
+>
+> - **Écran bleu « Windows a protégé votre ordinateur » (SmartScreen).** Le cas courant. Clique sur **Informations complémentaires**, puis sur **Exécuter quand même**. C'est tout.
+> - **« Le Contrôle intelligent des applications a bloqué une application » (sans bouton « Exécuter quand même »).** Plus rare, sur certains Windows 11 récents. Il faut désactiver cette sécurité : **Démarrer → Sécurité Windows → Contrôle des applications et du navigateur → Paramètres du Contrôle intelligent des applications → Désactivé**. ⚠️ Une fois désactivée, Windows ne la réactive qu'en réinitialisant le système : c'est un choix qui t'appartient.
+>
+> Les **mises à jour** du jeu, elles, s'installent toutes seules sans rien lancer de tout ça (depuis la version 1.4.3).
 
 ---
 
@@ -112,6 +121,10 @@ Puis trois phases (**écriture, tournage, post-production**) où tu répartis le
 | Un jour dure | 8 s | 10 s | 15 s |
 
 ---
+
+## Nouveautés de la version 1.4.3
+
+- **Mises à jour Windows plus fluides et silencieuses.** Elles ne lancent plus de nouvel installateur (que la sécurité de Windows, comme le Contrôle intelligent des applications, pouvait bloquer). Le jeu remplace simplement ses données et se relance. (Pour passer en 1.4.3, les joueurs encore en 1.4.0–1.4.2 réinstallent une dernière fois à la main ; ensuite tout est automatique.)
 
 ## Nouveautés de la version 1.4.2
 
