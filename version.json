@@ -1,12 +1,12 @@
 {
-  "version": "1.4.1",
-  "notes": "Équilibrage : en streaming, un catalogue complet retient enfin tes abonnés. Les films que tu ne peux pas licencier (topic non débloqué, genre réservé par un concurrent) ne te font plus perdre d'abonnés.\n\nBalance: on streaming, a complete catalog finally keeps your subscribers. Films you cannot license (topic not unlocked, genre reserved by a rival) no longer cost you subscribers.",
-  "url": "https://raw.githubusercontent.com/ncstfr-eng/cine-garage/main/maj/Cine-Garage-MAJ-1.4.1.exe",
-  "sha256": "483861648a2ddf879d3fa922ed8d01be6234cd47ca11e6cb4d4056f68cbac27c",
-  "taille": 33870234,
-  "signature": "K28M2NBEGgTJEMJn1B6u0HIWz1YM3fmFrCQmXgT5fLqBfJaStBOrwkCGmqfXQvI0j70lmcuyEt/PO+n9zMmBRkmFtM+OW16bZ7qxET9EOMM5JneiZgZwi1wkxZNfgVD3Wvc9Qltt8uyn4vmXegGicekn8Y8dR3GrCU113ZAZ2e+HeYPWnlVZ2+5KDqE9RIClFDF0PoqwlFlzewVslftB5QvON2GHy1U2cFpTijkf99tbrmKrRTUHdEMJyjVCyrOvey+F8ahNe7vw8Xp9EdczxrbS0TXCEwcedYk5Sgeggcm+Qp8UInv9Otsm7lw6SrViGIOR1mJX+twKgFZMMz/mkgt+M5orGSiCXoLZ8VN6QtGXyOHJ3hSnJ7Arwh2h2Jrx6rXXCdh+r/WB+b2S0xwvfCB0ECQrjpdzeYgpJeAXNZUJEUb9As4wOWN0W1A2GFiqJagiJRl/RHFzUzPcdmOan9+DCASuQ3Zhda0TMxbCstTMspzFzPNE/VFH7e+nWRyz",
-  "linux_url": "https://raw.githubusercontent.com/ncstfr-eng/cine-garage/main/maj/Cine-Garage-Linux-1.4.1.zip",
-  "linux_sha256": "3bde116511141db6d6f4dfe7aff9d48586ebaceadf84cd1413e4c4defa70c4e1",
-  "linux_taille": 68063053,
-  "linux_signature": "W/u4VhYEzC3mks93Veriobi/AGQz3iVXuytBT4ZNNvAzGb9I2J3dLvmm8AxYyiGsTEHyIr4LmKnCcrrslW3s7SzhG3KQnykxyMlO31jY4+hFTNyRyYMnwLjOjr2d4D3R1pDy/JS/u4OBk1RXzP54H/J7St0QzWqcKYxaiQXckY1hz0eASZoBmXJry8Q0eV2TVBJSx0HyQj6UFYUgdQDoCwRM1aIPml4wbYMmhdFZ/Aj5ifk0XfXje3++P6q4WfC8/+ErUSKpL23oDVC3kPp+6hje3RYk2iE2vmay1VT84JQbD/qSRZAPfQe342vWXnKtECwfb/1iiz9oCtUuoQItSHkyI1Cz0lKZDFYQJRAVr7hmL2f2PwLEKGoEToqCYFqxJ1BEW8xR94pMdD+u9qF8Tzn7wlAjccIfdROVDzTXZHvicjOiI0ZoRXeMLaSzl6DYOZ/l0w4BOObFE/UbOWLPAbv0S0eX501jTWYL1xEcmNg9VuWHzpMx3oXoMloAOrCh"
+  "version": "1.4.2",
+  "notes": "Correctif : la mise à jour automatique sous Windows se lançait mal (« Impossible de lancer l'installateur »). C'est réparé. Rappel équilibrage : en streaming, un catalogue complet retient enfin tes abonnés.\n\nFix: the automatic update on Windows failed to launch (“Could not launch the installer”). Fixed. Balance reminder: on streaming, a complete catalog finally keeps your subscribers.",
+  "url": "https://raw.githubusercontent.com/ncstfr-eng/cine-garage/main/maj/Cine-Garage-MAJ-1.4.2.exe",
+  "sha256": "7eef18e62129bd390e21ee9301b48702afb6b0cb98bc61a00733b18207bd2dfc",
+  "taille": 33869748,
+  "signature": "YkHuKgMzETjbSTVBqMVMvMCSBO11LvQs7jcyVGeNx38jNsO9yJBHGAwobWE7fpvlT+Wa4KAuAu4I3bNU/w3qiAKpCrGNM5mYun1tgtofAdD4OKuG0dSzP5axskmP5WT6oYk+HLUtPidZxlsUqi1CJQDPkWv+cV7GoRc9vi8bAsgnL20lzLKVMVQLJdHv3W0v7pH+rc6jAYWSpYEjf29YXBFhC8DOJRqxk+Vdz0JnkTjGmG1jJaEcUEVoICch4AL66Fv+kVDcuMkGzSUx5hKtC72RFi4hG8cDdWmykstuIHnFZZtEX2CXg8QWiR0+zn4CNgDid5x0iedhoRWqjhiQ9SgMfeIOFCnI4ifjpDXyrLHYMEpIV1OhykXNL5k/e6KfuEMUKfInXncRtiG9TdgQFcM2c1MuIIqWi+XyLxOcpecB+uCPP5CysnZTo1FSF1GTP/5IKzh06v/K9MkquvaAl6h+PG4yev1mCK7JyiLkXKvOJPDo5RYpt09nA4u5YE8G",
+  "linux_url": "https://raw.githubusercontent.com/ncstfr-eng/cine-garage/main/maj/Cine-Garage-Linux-1.4.2.zip",
+  "linux_sha256": "d9feb41295403010405f69459a244c24f7b282dc4fb10d347a59fe7efd46e875",
+  "linux_taille": 68063217,
+  "linux_signature": "Ejxwbs3Vp12STQw4O/51Ii2mc3DWYLLS+dpUN9SCl1kzrFOaPJ3QgnYuxrOQbVTRIF6PUV8sHbLiss4xs8uf8VpdJoEhEhRl51bYf2k6SCMNSlmIov+ZB1mb5trQ71tHwewAD+/+/XNnu9m6Wy4VXomuKa3medMMXdS47kKBVcKggBvOG/PDCqbtozrwF9FrWDwQxkZKWZ9Ifn6d7F1/rYxzsWmCBkSH72K6RaSMoh5p/cY/LRHNBvgvtkqqJYY949JPb+ey9N46MsSaSi7ok1/p/7Z8v/3NqgOAQZemMiWGCKuoo0NKh251AfG9tWTnYnuDQM01yCL1hTacFPXk1l+lGgNn5a9v9hCSBWIBWnV//KxGsE64E3fktWL9SsxZ4j7CCpCfswa7vqj65SIdIaXPVocgbux5VPQ7dc0ey0dClzCfBfu2en7SsZOdN9/MJiD1yp1c//FC3+thgPyAsHx2pkgvRGJW7qT+cIKB2OOarLdVJ82jf4WANfTK6Amt"
 }

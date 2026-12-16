@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ncstfr-eng/cine-garage/raw/main/telecharger/Cine-Garage-Installation.exe"><img src="docs/telecharger-1.4.1.png" width="360" alt="Télécharger le jeu (Windows, 54 Mo, version 1.4.1)"></a>
+  <a href="https://github.com/ncstfr-eng/cine-garage/raw/main/telecharger/Cine-Garage-Installation.exe"><img src="docs/telecharger-1.4.2.png" width="360" alt="Télécharger le jeu (Windows, 54 Mo, version 1.4.2)"></a>
 </p>
 
 <p align="center">
@@ -112,6 +112,10 @@ Puis trois phases (**écriture, tournage, post-production**) où tu répartis le
 | Un jour dure | 8 s | 10 s | 15 s |
 
 ---
+
+## Nouveautés de la version 1.4.2
+
+- **Correctif de la mise à jour automatique sous Windows.** La mise à jour échouait au lancement de l'installateur (« Impossible de lancer l'installateur de mise à jour ») à cause d'un chemin mal formé : c'est réparé, avec en plus un repli par l'explorateur Windows. (Pour passer en 1.4.2, les joueurs encore en 1.4.0/1.4.1 réinstallent une dernière fois à la main ; ensuite tout est automatique.)
 
 ## Nouveautés de la version 1.4.1
 
