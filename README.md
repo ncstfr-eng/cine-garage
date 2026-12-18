@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ncstfr-eng/cine-garage/raw/main/telecharger/Cine-Garage-Installation.exe"><img src="docs/telecharger-1.4.3.png" width="360" alt="Télécharger le jeu (Windows, 54 Mo, version 1.4.3)"></a>
+  <a href="https://github.com/ncstfr-eng/cine-garage/raw/main/telecharger/Cine-Garage-Installation.exe"><img src="docs/telecharger-1.4.4.png" width="360" alt="Télécharger le jeu (Windows, 54 Mo, version 1.4.4)"></a>
 </p>
 
 <p align="center">
@@ -121,6 +121,11 @@ Puis trois phases (**écriture, tournage, post-production**) où tu répartis le
 | Un jour dure | 8 s | 10 s | 15 s |
 
 ---
+
+## Nouveautés de la version 1.4.4
+
+- **Quatre nouveaux pays à conquérir au campus (ère 4) :** États-Unis, Mexique, Argentine et Afrique du Sud, avec de très gros marchés d'abonnés.
+- **Passage au campus revu :** l'ère 4 se débloque dès **15 000 abonnés et 2 000 000 €** — la limite d'année (2010) a été retirée.
 
 ## Nouveautés de la version 1.4.3
 
